@@ -1,4 +1,4 @@
-
+# LILIAS STUFF
 --STEG 1 -DB SourseSystemes
 
 create database SourseSystemes
@@ -127,5 +127,6 @@ CREATE TABLE DimRoutes (
     DestinationState VARCHAR(50),
     DestinationCountry VARCHAR(50)
 );
+
 
 -- DimDate och FactFlights tabellerna skapade jag i SSIS
